@@ -1,0 +1,96 @@
+h1{
+    color: #49C7F2;
+    text-align: center;
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+
+    font-size: 50px;
+    text-decoration: coral;
+
+}
+header{
+    background-color: #0c484aaa;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul{
+    text-align: center;
+    flex-direction: column;
+}
+
+nav li{
+margin-right: 20px;
+}
+
+p{
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  color: #60EB36;
+}
+
+
+.subtitulo_color{
+    color: brown;
+}
+li{
+ font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h2{
+    
+    font-size: 30px;
+
+}
+title{
+font-style: normal;
+}
+    
+.card{
+   
+    background-color: #60EB36;
+    width: 490px;
+    border: 10px solid #7f1490aa;
+    padding: 10px;
+    text-align: center;
+    border-radius: 67px;
+    
+    
+}
+.contenedorpadre{
+background-color: #c23f1e;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+
+margin: 0 auto;
+
+}
+
+@media screen and (max-width:740px) {
+    header{
+        flex-direction: column;
+        align-items: flex-start
+    }
+    h1{
+    color: #49C7F2;
+    text-align: center;
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+
+    font-size: 30px;
+    text-decoration: coral;
+}
+nav ul{
+    text-align: center;
+    flex-direction: column;
+    list-style: none;
+}
+
+}
